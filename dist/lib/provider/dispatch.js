@@ -48,6 +48,7 @@ export const PROVIDER_MAP = {
     "vibe-acp": "mistral",
     cursor: "cursor",
     commandcode: "commandcode",
+    "command-code": "commandcode",
     openference: "openference",
     dl: "dl",
     directionallylocal: "dl",
